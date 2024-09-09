@@ -1,6 +1,8 @@
 # Vitis HLS Overview
 
+This tutorial shows how to setup a Vitis HLS project.
 
+The Vitis HLS tool version is 2024.1.
 
 ---
 ## Documentation
@@ -9,4 +11,4 @@
 ---
 ## Vitis HLS Tutorial
 
-* [Project Setup](project_setup.md)
+* Setting up a Vitis HLS project: [[hls_project_setup]]
